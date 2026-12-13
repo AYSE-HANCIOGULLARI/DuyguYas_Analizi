@@ -1,0 +1,12 @@
+# Jupyter ve Python geçici dosyaları
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# İndirme sırasında oluşan geçici dosyalar
+*.tmp
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
