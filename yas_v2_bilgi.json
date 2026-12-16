@@ -1,0 +1,20 @@
+{
+  "siniflar": [
+    "0-9",
+    "10-19",
+    "20-29",
+    "30-39",
+    "40-59",
+    "60+"
+  ],
+  "boyut": 96,
+  "renk": "renkli",
+  "mimari": "MobileNetV2",
+  "test_dogrulugu": 58.7,
+  "veri_setleri": "FairFace + UTKFace",
+  "ayri_dogruluk": {
+    "FairFace": 57.1,
+    "UTKFace": 66.0
+  },
+  "komsu_dahil": 93.9
+}

@@ -1,0 +1,20 @@
+{
+  "siniflar": [
+    "Kızgın",
+    "İğrenme",
+    "Korku",
+    "Mutlu",
+    "Üzgün",
+    "Şaşkın",
+    "Nötr"
+  ],
+  "boyut": 96,
+  "renk": "gri",
+  "mimari": "MobileNetV2",
+  "test_dogrulugu": 63.4,
+  "veri_setleri": "FER2013 + AffectNet",
+  "ayri_dogruluk": {
+    "FER2013": 63.0,
+    "AffectNet": 63.9
+  }
+}
