@@ -1,6 +1,8 @@
 streamlit
-opencv-python
+opencv-python<5
 tensorflow
+h5py
 numpy
 pandas
 pillow
+altair
